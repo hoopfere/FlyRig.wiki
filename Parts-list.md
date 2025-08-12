@@ -31,3 +31,4 @@
 | 1/4" wood project board (24x48") | Photostimulation rig | Harware store |  | 2.0 | $14.00 | $28.00 |
 | Clear Scratch- and UV-Resistant Cast Acrylic Bar, 4" Wide x 1/4" Thick, 2 Feet Long | Behavior Chamber | McMaster-Carr | [1227T269](https://www.mcmaster.com/products/acrylic/thickness~1-4/width~4/length~24/length~2-ft/) | 1.0 | $4.50 | $4.50 |
 | 18-8 Stainless steel socket head screws, 6-32 (pack of 5) | Behavior Chamber | McMaster-Carr | [90008A621](https://www.mcmaster.com/90008A621/) | 1.0 | $7.42 | $7.42 |
+|  |  |  |  |  | **TOTAL** | **$362.52** |
