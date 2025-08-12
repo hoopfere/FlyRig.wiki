@@ -1,4 +1,4 @@
-| Parts | Description | Company | Product Number | Quantity for 1 rig | Price/item | Price |
+| Parts | Description | Company | Product Number & Link | Quantity for 1 rig | Price/item | Price |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: |
 | _Circuit board_ |  |  |  |  |  |  |
 | Deep Red (655nm) LUXEON Rebel LED, Mounted on a 10mm Square CoolBase - 640 mW @ 700mA | High power LEDs & Accessories | Luxeon LED | [SR-05-D0000](https://www.luxeonstar.com/deep-red-10mm-square-coolbase-led-640mw) | 4.0 | $8.89 | $35.56 |
