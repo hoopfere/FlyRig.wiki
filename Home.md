@@ -6,6 +6,7 @@ Welcome to the FlyRig Wiki! Here, you'll find some basic information about FlyRi
 ## Basic Info
 * FlyRig Capabilities and Limitations
 * Read Before Building
+ 
 
 ## Assembly Instructions
 * Parts List
@@ -14,10 +15,17 @@ Welcome to the FlyRig Wiki! Here, you'll find some basic information about FlyRi
 ## Software
 * Download
 * Installing FlyRig
-* User Manual
+* FlyRig User Manual
 
-Teaching materials
+## Tracking Behavior
+* Download FlyTracker
+* Download JAABA
+* Download multiCropVideos
+* Tracking instructions
+
+## Teaching materials
 * Instructor Guide
+* Lab Worksheet
 * Behavior Descriptions
 * Example clips of behaviors
 * Behavior movies
