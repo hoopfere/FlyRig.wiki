@@ -1,9 +1,6 @@
-# Carleton FlyRig
+# FlyRig
 
-Welcome to **Carleton FlyRig** — a low-cost, open-source platform for optogenetics in Drosophila.
+Welcome to the FlyRig Wiki! Here, you'll find some basic information about FlyRig's capabilities, assembly instructions, a user manual, and teaching materials to use FlyRig in your class. We recommend reading in order first, then coming back to specifics you need later.
 
-- LED-based photostimulation with timing control
-- Parallel arenas for multi-subject recording
-- Simple software for stimulus protocols & data export
 
 See the pages in the sidebar to learn more.
