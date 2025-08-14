@@ -17,10 +17,9 @@ The system can be built for approximately $350 (depending on available lab resou
 * Fabrication and construction
 
 ## Software
-* Download
+* [[FlyRig Software]]
 * Installing FlyRig
 * FlyRig User Manual
-* Example Autocontrol csv file
 
 ## Tracking Behavior
 * FlyTracker [Download](https://kristinbranson.github.io/FlyTracker/)
