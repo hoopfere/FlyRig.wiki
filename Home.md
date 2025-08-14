@@ -11,7 +11,7 @@ The system can be built for approximately $350 (depending on available lab resou
  
 
 ## Assembly Instructions
-* Parts List
+* [[Parts List]]
 * Fabrication and construction
 
 ## Software
