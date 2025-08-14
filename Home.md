@@ -1,6 +1,8 @@
 # FlyRig
 
-Welcome to the FlyRig Wiki! Here, you'll find some basic information about FlyRig's capabilities, assembly instructions, a user manual, and teaching materials to use FlyRig in your class. We recommend reading in order first, then coming back to specifics you need later.
+Welcome to the FlyRig Wiki! FlyRig is an inexpensive, open-source photostimulation and behavior-recording system designed for optogenetic experiments in Drosophila melanogaster. It allows instructors and students to deliver precise light stimulation to flies while recording their behavior in parallel arenas, making it ideal for studying neural control of social behaviors such as courtship and aggression.
+
+The system can be built for approximately $350 (depending on available lab resources) and typically requires ~6–8 hours of assembly time. Construction involves basic electronics assembly, laser cutting, and computer setup; prior experience with soldering, laser cutting, and Arduino programming is helpful but not required if step-by-step instructions are followed.
 
 
 ## Basic Info
@@ -25,7 +27,5 @@ Welcome to the FlyRig Wiki! Here, you'll find some basic information about FlyRi
 
 ## Teaching materials
 * Instructor Guide
-* Lab Worksheet
-* Behavior Descriptions
 * Example clips of behaviors
 * Behavior movies
