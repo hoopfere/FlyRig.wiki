@@ -12,16 +12,19 @@ The system can be built for approximately $350 (depending on available lab resou
 
 ## Assembly Instructions
 * [[Parts List]]
+* Lasercutter templates
+* FlyRig PCB files
 * Fabrication and construction
 
 ## Software
 * Download
 * Installing FlyRig
 * FlyRig User Manual
+* Example Autocontrol csv file
 
 ## Tracking Behavior
-* Download FlyTracker
-* Download JAABA
+* FlyTracker [Download](https://kristinbranson.github.io/FlyTracker/)
+* JAABA [Download](https://jaaba.sourceforge.net)
 * Download multiCropVideos
 * Tracking instructions
 
