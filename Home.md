@@ -25,6 +25,7 @@ The system can be built for approximately $350 (depending on available lab resou
 ## Tracking Behavior
 * FlyTracker [Download](https://kristinbranson.github.io/FlyTracker/)
 * JAABA [Download](https://jaaba.sourceforge.net)
+* Behavior classifiers
 * Download multiCropVideos
 * Tracking instructions
 
