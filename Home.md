@@ -28,7 +28,7 @@ The system can be built for approximately $350 (depending on available lab resou
 * JAABA [Download](https://jaaba.sourceforge.net)
 * [Behavior classifiers](https://github.com/hoopfere/FlyRig/blob/main/teaching_materials/behavior_classifiers.zip)
 * Download multiCropVideos
-* Tracking instructions
+* [[Tracking instructions]]
 
 ## Teaching materials
 * [Instructor Guide](https://github.com/hoopfere/FlyRig/blob/main/teaching_materials/Optogenetics%20Lab%20Instructor%20Guide.docx)
