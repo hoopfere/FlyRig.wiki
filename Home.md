@@ -1,8 +1,15 @@
 # FlyRig
 
-Welcome to the FlyRig Wiki! FlyRig is an inexpensive, open-source photostimulation and behavior-recording system designed for optogenetic experiments in Drosophila melanogaster. It allows instructors and students to deliver precise light stimulation to flies while recording their behavior in parallel arenas, making it ideal for studying neural control of social behaviors such as courtship and aggression.
+Welcome to the FlyRig Wiki! FlyRig is an inexpensive photostimulation and behavior-recording system designed for optogenetic experiments in _Drosophila melanogaster_. It allows researchers, instructors and students to deliver precise light stimulation to flies while recording their behavior in parallel arenas. The system can be built for approximately $350 (depending on available lab resources) and typically requires ~6–8 hours of assembly time. Construction involves basic electronics assembly, laser cutting, and computer setup; prior experience with soldering, laser cutting, and Arduino programming is helpful but not required if step-by-step instructions are followed.
 
-The system can be built for approximately $350 (depending on available lab resources) and typically requires ~6–8 hours of assembly time. Construction involves basic electronics assembly, laser cutting, and computer setup; prior experience with soldering, laser cutting, and Arduino programming is helpful but not required if step-by-step instructions are followed.
+FlyRig is open-source and freely available was developed system developed by Eric D. Hoopfer<sup>1</sup> and Aaron Heidgerken-Greene<sup>2</sup>. <sup>1</sup> Neuroscience Program, and <sup>2</sup> Department of Physics and Astronomy, Carleton College, Northfield, MN. **Please direct questions to ([ehoopfer@carleton.edu](mailto:ehoopfer@carleton.edu))**
+
+FlyRig and its implementation in an undergraduate laboratory is described in detail in: "Investigating the neural control of social behavior in Drosophila melanogaster using a low-cost optogenetics system", Hoopfer and Heidgerken-Greene, _JUNE_, Fall 2025.
+
+
+### _This webpage is currently under development. We will continue to update the documentation._
+
+
 
 
 ## Documentation
