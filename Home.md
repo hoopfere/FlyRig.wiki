@@ -4,7 +4,7 @@ Welcome to the FlyRig Wiki! FlyRig is an inexpensive photostimulation and behavi
 
 FlyRig is open-source and freely available was developed system developed by Eric D. Hoopfer<sup>1</sup> and Aaron Heidgerken-Greene<sup>2</sup>. <sup>1</sup> Neuroscience Program, and <sup>2</sup> Department of Physics and Astronomy, Carleton College, Northfield, MN. **Please direct questions to ([ehoopfer@carleton.edu](mailto:ehoopfer@carleton.edu))**
 
-FlyRig and its implementation in an undergraduate laboratory is described in detail in: "[Investigating the neural control of social behavior in Drosophila melanogaster using a low-cost optogenetics system](https://github.com/hoopfere/FlyRig/blob/main/teaching_materials/Hoopfer_JUNE_preprint.pdf)", Hoopfer and Heidgerken-Greene, _JUNE_, _in press_
+FlyRig and its implementation in an undergraduate laboratory is described in detail in: "[Investigating the neural control of social behavior in Drosophila melanogaster using a low-cost optogenetics system](https://junejournal.scholasticahq.com/article/147378-investigating-the-neural-control-of-social-behavior-in-_drosophila-melanogaster_-using-a-low-cost-optogenetics-system)", Hoopfer and Heidgerken-Greene, _JUNE_, 24(1), 4–14. [https:/​/​doi.org/​10.59390/​001c.147378](https://doi.org/10.59390/001c.147378)
 
 
 ### _This webpage is currently under development. We will continue to update the documentation._
