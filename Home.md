@@ -28,7 +28,7 @@ FlyRig and its implementation in an undergraduate laboratory is described in det
 
 
 ## Software
-* [[FlyRig Software]]
+* [FlyRig Software](https://github.com/hoopfere/FlyRig/releases/tag/v1.7.0)
 
 ## Tracking Behavior
 * FlyTracker [Download](https://kristinbranson.github.io/FlyTracker/)
