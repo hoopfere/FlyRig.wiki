@@ -52,9 +52,7 @@ The following parts should be cut on a laser cutter.
 
 ### Assemble LED plate
 
-
-
-1. Attach LEDs to the plate
+#### Attach LEDs to the plate
 
 1. The LED plate is etched with three lines to guide the placement of the IR LED strips and squares where high-powered LEDs can be placed.
 
@@ -66,7 +64,7 @@ The following parts should be cut on a laser cutter.
 
 **Attention!** The high-powered LEDs will be connected in series. Place them so that the positive pad of one faces the negative pad of the next one, as shown below.
 
-2. Wire the LEDs
+#### Wire the LEDs
 
 1. Connect the IR LED strips in parallel.
 
@@ -88,11 +86,11 @@ The following parts should be cut on a laser cutter.
 
 - Insert the wires into the connectors as shown below.
 
-1. Solder wires to the indicator LED (an infrared LED) and solder onto wires crimps for a 2-pin connector (same as high-powered LED wires).
+8. Solder wires to the indicator LED (an infrared LED) and solder onto wires crimps for a 2-pin connector (same as high-powered LED wires).
 
-2. **Assemble the circuit board**
+### **Assemble the circuit board**
 
-1. Solder pins into Adafruit Quad DAC board (MCP4728)
+#### 1. Solder pins into Adafruit Quad DAC board (MCP4728)
 
 - Cut down the pin strip to 6 pins (as shown).
 
@@ -126,11 +124,11 @@ The following parts should be cut on a laser cutter.
 
 # **Download and Install FlyRig Software**
 
-**Option 1: Windows (executable)**
+## **Option 1: Windows (executable)**
 
 1. Download the latest executable version of FlyRig ([here](https://github.com/hoopfere/FlyRig/releases/tag/v1.7.0)).
 
-**Option 2: Windows (source code)**
+## **Option 2: Windows (source code)**
 
 1. Install LTS version of nodejs ([https://nodejs.org/en/](https://nodejs.org/en/)).
 
@@ -158,7 +156,7 @@ The following parts should be cut on a laser cutter.
 
 - npm install 
 
-**Option 3: Mac (source code)**
+## **Option 3: Mac (source code)**
 
 1. Download node (nodejs.org/en/download)
 
@@ -174,7 +172,16 @@ The following parts should be cut on a laser cutter.
 
 - Make sure you are in the /Documents/FlyRig/CCIS-2020-011-FlyRig folder before typing: npm install
 
-- **Load Arduino code onto the circuit board**
+
+## **Install Silicon Lab driver (for Arduino Board)**
+
+1. Download and install [Silicone Labs COM port driver](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip).
+
+2. Open the Device Manager, click “Update driver” on the Silicone Labs device, and browse to the unpacked zip folder that was downloaded.
+
+3. Restart your computer
+
+## **Load Arduino code onto the circuit board**
 
 1. Download [Arduino](https://www.arduino.cc/en/software) software.
 
@@ -202,17 +209,9 @@ The following parts should be cut on a laser cutter.
 
 - Your board is now ready to use!
 
-## **Install Camera driver**
+- **Note:** The most common error you will encounter is if the wrong port was selected for the board. Select a different port and try uploading again.
 
-1. Download and install [Silicone Labs COM port driver](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip).
-
-2. Open the Device Manager, click “Update driver” on the Silicone Labs device, and browse to the unpacked zip folder that was downloaded.
-
-3. Restart your computer
-
-**Note:** The most common error you will encounter is if the wrong port was selected for the board. Select a different port and try uploading again.
-
-6. **Assemble the system**
+## **Assemble the system**
 
 1. Connect the camera to the computer.
 
@@ -226,13 +225,13 @@ The following parts should be cut on a laser cutter.
 
 **Note:** If the power supply is connected but the Metro Mini board is not, the LEDs will remain on at full intensity.
 
-7. **Start FlyRig**
+## **Start FlyRig**
 
-**Windows executable version**
+### **Windows executable version**
 
 - Double-click on FlyRig.exe icon
 
-**Window (source code)**
+### **Window (source code)**
 
 - Launch nodejs “command prompt” and type:
 
@@ -240,7 +239,7 @@ The following parts should be cut on a laser cutter.
 
 - npm start
 
-**Mac (source code)**
+### **Mac (source code)**
 
 - To run FlyRig, open a terminal window and type:
 
