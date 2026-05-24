@@ -202,7 +202,7 @@ The following parts should be cut on a laser cutter.
 
 - Your board is now ready to use!
 
-- **Install Camera driver**
+## **Install Camera driver**
 
 1. Download and install [Silicone Labs COM port driver](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip).
 
