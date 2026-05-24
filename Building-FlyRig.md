@@ -128,7 +128,7 @@ The following parts should be cut on a laser cutter.
 
 **Option 1: Windows (executable)**
 
-1. Download the latest executable version of FlyRig (here).
+1. Download the latest executable version of FlyRig (here[https://github.com/hoopfere/FlyRig/releases/tag/v1.7.0]).
 
 **Option 2: Windows (source code)**
 
